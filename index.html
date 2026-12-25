@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lịch trình Tokyo tháng 4/2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pink:#ff5d8f; --red:#e63946; --orange:#ff9f1c; --yellow:#ffd23f;
+  --green:#2ec4b6; --matcha:#7cb518; --blue:#3a86ff; --indigo:#3d348b; --purple:#9b5de5;
+  --ink:#1d1b3a; --paper:#fff8f0; --card:#ffffff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);
+  background:var(--paper);line-height:1.6;font-size:16px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+h1,h2,h3{line-height:1.2;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* HERO */
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,var(--indigo),var(--pink) 60%,var(--orange))}
+.hero img{position:absolute;inset:0}
+.hero::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(61,52,139,.35) 0%,rgba(255,93,143,.25) 45%,rgba(29,27,58,.88) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:56px;width:100%}
+.kicker{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:800;padding:6px 16px;border-radius:999px;
+  font-size:14px;letter-spacing:.04em;text-transform:uppercase;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(40px,8vw,92px);font-weight:900;margin:18px 0 10px;text-shadow:0 4px 24px rgba(0,0,0,.35)}
+.hero h1 span{color:var(--yellow)}
+.hero p{font-size:clamp(17px,2.2vw,22px);max-width:720px;margin:0 0 26px;font-weight:500}
+.stats{display:flex;flex-wrap:wrap;gap:12px}
+.stat{background:rgba(255,255,255,.16);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.4);
+  border-radius:18px;padding:12px 20px}
+.stat b{display:block;font-size:26px;font-weight:900;line-height:1.1}
+.stat small{font-size:13px;opacity:.95}
+.petal{position:absolute;top:-40px;z-index:3;font-size:22px;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translate(120px,110vh) rotate(540deg)}}
+@media (prefers-reduced-motion:reduce){.petal{display:none}html{scroll-behavior:auto}}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,248,240,.92);backdrop-filter:blur(10px);
+  border-bottom:3px solid var(--ink)}
+nav .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+nav a{flex:none;text-decoration:none;font-weight:700;font-size:14px;padding:7px 15px;border-radius:999px;
+  border:2px solid var(--ink);background:#fff;transition:transform .15s}
+nav a:hover{transform:translateY(-2px) rotate(-1deg);background:var(--yellow)}
+
+/* SECTIONS */
+section{padding:72px 0}
+.title{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.title .emo{font-size:44px}
+.title h2{font-size:clamp(30px,4.5vw,46px);font-weight:900}
+.lead{font-size:18px;max-width:780px;margin:0 0 32px}
+.band-pink{background:linear-gradient(135deg,#ffe0ec,#fff0d6)}
+.band-blue{background:linear-gradient(135deg,#dff4ff,#e9e4ff)}
+.band-green{background:linear-gradient(135deg,#e2f9e1,#fff7c9)}
+.band-dark{background:linear-gradient(135deg,var(--indigo),#7b2d8e);color:#fff}
+
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--card);color:var(--ink);border:3px solid var(--ink);border-radius:22px;padding:22px;
+  box-shadow:6px 6px 0 var(--ink)}
+.card h3{font-size:20px;font-weight:800;margin-bottom:8px}
+.card p{margin:0}
+.card ul{margin:8px 0 0;padding-left:20px}
+.card li{margin:4px 0}
+
+/* GROUP */
+.people{display:flex;flex-wrap:wrap;gap:14px}
+.ppl{flex:1 1 180px;border-radius:20px;padding:18px;color:#fff;font-weight:700;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.ppl b{font-size:38px;font-weight:900;display:block;line-height:1}
+.ppl small{font-weight:500;font-size:13px;display:block;margin-top:4px}
+
+/* DAYS */
+.day{border:3px solid var(--ink);border-radius:28px;overflow:hidden;background:#fff;box-shadow:8px 8px 0 var(--ink);margin-bottom:40px}
+.day-head{display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:18px 24px;color:#fff;background:var(--c)}
+.day-num{font-size:44px;font-weight:900;line-height:1;background:#fff;color:var(--c);border-radius:16px;padding:8px 16px;border:3px solid var(--ink)}
+.day-head h3{font-size:clamp(22px,3vw,30px);font-weight:900}
+.day-head .date{font-weight:600;opacity:.95}
+.badge{margin-left:auto;background:var(--ink);color:#fff;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;gap:4px;height:300px;background:var(--ink)}
+.ph{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--c),var(--yellow))}
+.ph img{transition:transform .5s}
+.ph:hover img{transform:scale(1.07)}
+.ph span{position:absolute;left:10px;bottom:10px;background:rgba(29,27,58,.82);color:#fff;font-size:12.5px;font-weight:700;
+  padding:4px 11px;border-radius:999px}
+.day-body{display:grid;grid-template-columns:1.6fr 1fr;gap:26px;padding:24px}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{position:relative;padding:0 0 14px 92px;min-height:30px}
+.tl time{position:absolute;left:0;top:0;width:76px;text-align:center;font-weight:800;font-size:13.5px;background:var(--c);
+  color:#fff;border-radius:999px;padding:2px 0}
+.tl li::before{content:"";position:absolute;left:82px;top:10px;bottom:-6px;width:2px;background:#e3dfd6}
+.tl li:last-child::before{display:none}
+.side{display:flex;flex-direction:column;gap:12px}
+.chip{border-radius:16px;padding:12px 14px;font-size:14.5px;border:2px dashed var(--ink)}
+.chip b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+.chip.food{background:#fff1d0}.chip.kid{background:#dff4ff}.chip.note{background:#ffe0ec}
+@media(max-width:760px){.gallery{grid-template-columns:1fr 1fr;height:auto}.ph{height:150px}.ph:first-child{grid-column:1/-1;height:210px}
+  .day-body{grid-template-columns:1fr}.badge{margin-left:0}.tl li{padding-left:86px}}
+
+/* FOOD */
+.food{border:3px solid var(--ink);border-radius:22px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:6px 6px 0 var(--ink);
+  transition:transform .2s}
+.food:hover{transform:translateY(-6px) rotate(-.6deg)}
+.food .ph{height:180px;--c:var(--orange)}
+.food div.t{padding:16px 18px 20px}
+.food h3{font-size:21px;font-weight:900}
+.food .where{font-size:13px;font-weight:700;color:var(--red);margin:2px 0 8px}
+.food p{margin:0;font-size:14.5px}
+.tag{display:inline-block;background:var(--ink);color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:2px 10px;margin:8px 4px 0 0}
+
+/* TABLE */
+.tbl{width:100%;border-collapse:separate;border-spacing:0;background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:20px;overflow:hidden;
+  box-shadow:6px 6px 0 var(--ink)}
+.tbl th{background:var(--ink);color:#fff;text-align:left;padding:13px 16px;font-size:14px}
+.tbl td{padding:13px 16px;border-top:2px solid #f0ebe0;vertical-align:top}
+.tbl tr:last-child td{background:var(--yellow);font-weight:900;font-size:17px}
+.tbl .vnd{color:var(--red);font-weight:800;white-space:nowrap}
+.tbl .yen{color:#666;white-space:nowrap}
+.scroll{overflow-x:auto;padding:0 8px 10px 0}
+
+/* CONVERTER */
+.conv{display:flex;flex-wrap:wrap;gap:16px;align-items:center;background:var(--yellow);border:3px solid var(--ink);border-radius:22px;
+  padding:20px 24px;box-shadow:6px 6px 0 var(--ink);margin-bottom:28px;color:var(--ink)}
+.conv input{font:inherit;font-size:24px;font-weight:800;width:190px;padding:8px 14px;border:3px solid var(--ink);border-radius:14px}
+.conv output{font-size:28px;font-weight:900;color:var(--red)}
+.quick{display:flex;flex-wrap:wrap;gap:8px;width:100%}
+.quick button{font:inherit;font-weight:700;font-size:13.5px;border:2px solid var(--ink);background:#fff;border-radius:999px;padding:5px 13px;cursor:pointer}
+.quick button:hover{background:var(--pink);color:#fff}
+
+/* CHECKLIST */
+.check{list-style:none;margin:0;padding:0}
+.check li{margin:0 0 10px}
+.check label{display:flex;gap:12px;align-items:flex-start;background:#fff;color:var(--ink);border:2.5px solid var(--ink);border-radius:16px;padding:12px 16px;cursor:pointer}
+.check input{width:22px;height:22px;margin-top:2px;accent-color:var(--pink);flex:none}
+.check input:checked + span{text-decoration:line-through;opacity:.55}
+.check small{display:block;font-weight:700;color:var(--purple)}
+
+footer{background:var(--ink);color:#d9d6f0;padding:40px 0;font-size:12.5px}
+footer h3{color:#fff;font-size:16px;margin-bottom:10px}
+footer p{margin:0 0 10px}
+.warn{background:#fff;border-left:8px solid var(--red);border-radius:14px;padding:14px 18px;margin-top:26px;font-size:14.5px;color:var(--ink)}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/View_of_Mount_Fuji_from_Lake_Ashi.jpg/960px-View_of_Mount_Fuji_from_Lake_Ashi.jpg" alt="Núi Phú Sĩ nhìn từ hồ Ashi, Hakone" onerror="this.remove()">
+  <div class="wrap">
+    <span class="kicker">🌸 Hội bạn Úc · Nhật · Việt Nam</span>
+    <h1>Tokyo <span>tháng 4</span> 2027</h1>
+    <p>8 ngày 7 đêm ăn chơi Tokyo, Kamakura và Hakone. Lịch nhẹ cho gia đình có con nhỏ, ưu tiên đồ ăn ngon và mua sắm.</p>
+    <div class="stats">
+      <div class="stat"><b>10 → 17/4</b><small>Thứ Bảy đến thứ Bảy</small></div>
+      <div class="stat"><b>13 người</b><small>5 gia đình, 3 nước</small></div>
+      <div class="stat"><b>6 + 1 đêm</b><small>Tokyo + ryokan Hakone</small></div>
+      <div class="stat"><b>¥1 = 165đ</b><small>Tỉ giá quy đổi</small></div>
+    </div>
+  </div>
+</header>
+
+<nav><div class="wrap">
+  <a href="#nhom">👨‍👩‍👧 Nhóm</a><a href="#lich">🗓️ Lịch trình</a><a href="#an">🍣 Ăn uống</a><a href="#mua">🛍️ Mua sắm</a>
+  <a href="#be">🧸 Con nhỏ</a><a href="#tien">💴 Chi phí</a><a href="#dat">✅ Đặt trước</a><a href="#them">✨ Đề xuất thêm</a>
+</div></nav>
+
+<section id="nhom" class="band-pink"><div class="wrap">
+  <div class="title"><span class="emo">👨‍👩‍👧‍👦</span><h2>Nhóm mình và ngày đi</h2></div>
+  <p class="lead">Đi sau kỳ nghỉ xuân của Nhật (hết khoảng 7/4) và trước Tuần lễ Vàng (từ 29/4): vé, phòng dễ đặt hơn, điểm tham quan bớt đông.</p>
+  <div class="people">
+    <div class="ppl" style="background:var(--blue)">🇦🇺 Úc<b>3</b><small>1 gia đình</small></div>
+    <div class="ppl" style="background:var(--red)">🇯🇵 Nhật<b>1</b><small>Đầu mối tại Tokyo</small></div>
+    <div class="ppl" style="background:var(--orange)">🇻🇳 Việt Nam<b>6</b><small>2 gia đình 3 người</small></div>
+    <div class="ppl" style="background:var(--green)">🇻🇳 Việt Nam<b>2</b><small>1 gia đình 2 người</small></div>
+    <div class="ppl" style="background:var(--purple)">🇻🇳 Việt Nam<b>1</b><small>Đi một mình</small></div>
+  </div>
+  <div class="grid g3" style="margin-top:28px">
+    <div class="card"><h3>🚫 Mốc cần tránh</h3><ul>
+      <li><b>29/4 – 5/5:</b> Tuần lễ Vàng ở Nhật, giá phòng tăng mạnh.</li>
+      <li><b>Cuối tháng 3 – 5/4:</b> cao điểm hoa anh đào, rất đông.</li>
+      <li><b>Khoảng 16/4 và 30/4:</b> Giỗ Tổ, lễ 30/4 ở Việt Nam, vé máy bay tăng.</li>
+    </ul></div>
+    <div class="card"><h3>🌤️ Thời tiết</h3><p>10–20°C, có mưa rải rác. Mặc nhiều lớp, mang áo khoác mỏng và ô gấp. Hakone lạnh hơn Tokyo vài độ.</p></div>
+    <div class="card"><h3>🌸 Hoa</h3><p>Anh đào ở trung tâm Tokyo đã tàn, nhưng Hakone nở muộn hơn nên vẫn có cơ hội ngắm. Cuối tháng 4 có tử đằng và nemophila.</p></div>
+  </div>
+</div></section>
+
+<section id="lich"><div class="wrap">
+  <div class="title"><span class="emo">🗓️</span><h2>Lịch trình 8 ngày</h2></div>
+  <p class="lead">Mỗi ngày một khu chính, xuất phát khoảng 9:00, về khách sạn trước 20:30. Kamakura và Hakone đi ngày thường để tránh khách cuối tuần.</p>
+  <div id="days"></div>
+</div></section>
+
+<section id="an" class="band-dark"><div class="wrap">
+  <div class="title"><span class="emo">🍣</span><h2>Ăn gì ở đâu</h2></div>
+  <p class="lead">Nhóm 13 người nên đặt bàn trước 2–4 tuần qua Tabelog hoặc Hot Pepper, và chấp nhận ngồi 2–3 bàn cạnh nhau.</p>
+  <div class="grid g3" id="foods"></div>
+</div></section>
+
+<section id="mua" class="band-green"><div class="wrap">
+  <div class="title"><span class="emo">🛍️</span><h2>Mua sắm mỹ phẩm, thuốc</h2></div>
+  <p class="lead">Tập trung vào hai buổi: chiều Chủ nhật ở Ginza (ngày 2) và sáng thứ Sáu ở Ameyoko (ngày 7), để không phải xách đồ đi Hakone.</p>
+  <div class="grid g2">
+    <div class="food"><div class="ph" style="height:220px"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ueno_20241210_133139.jpg/960px-Ueno_20241210_133139.jpg" alt="Phố Ameyoko, Ueno" onerror="this.remove()"><span>Ameyoko, Ueno</span></div>
+      <div class="t"><h3>Mua ở đâu</h3><ul style="margin:8px 0 0;padding-left:20px;font-size:14.5px">
+        <li><b>Matsumoto Kiyoshi, Sundrug, Welcia:</b> thuốc và mỹ phẩm phổ thông, giá mỗi tiệm khác nhau.</li>
+        <li><b>Ameyoko (Ueno):</b> giá thấp, một số tiệm chỉ nhận tiền mặt và không hoàn thuế.</li>
+        <li><b>@cosme Tokyo (Harajuku):</b> mỹ phẩm theo bảng xếp hạng, có hàng dùng thử.</li>
+        <li><b>Don Quijote:</b> bánh kẹo, quà, mở khuya. Lối đi hẹp, khó đẩy xe nôi.</li>
+        <li><b>Tầng hầm bách hóa:</b> bánh kẹo cao cấp, mua ngày cuối.</li></ul></div></div>
+    <div class="grid" style="align-content:start">
+      <div class="card"><h3>💄 Mỹ phẩm hay mua</h3><p>Kem chống nắng Anessa, Biore UV · dưỡng da Hada Labo, Curel, Shiseido · mặt nạ, tẩy trang · thực phẩm chức năng DHC.</p></div>
+      <div class="card"><h3>💊 Thuốc không kê đơn</h3><p>Giảm đau EVE, Loxonin S · dạ dày Ohta's Isan · miếng dán Salonpas · nhỏ mắt Rohto · miếng dán hạ sốt cho trẻ.</p></div>
+      <div class="card" style="background:#ffe0ec"><h3>🧾 Hoàn thuế và hải quan</h3><ul>
+        <li>Mang hộ chiếu khi mua. Từ tháng 11/2026 Nhật chuyển sang trả thuế trước, hoàn lại khi xuất cảnh.</li>
+        <li>Người đang cư trú tại Nhật không được mua miễn thuế, kể cả mua hộ.</li>
+        <li>Một số thuốc cảm Nhật chứa codeine hoặc pseudoephedrine. Gia đình Úc cần đọc thành phần và khai báo.</li>
+        <li>Chia đều hàng theo người để không bị coi là hàng kinh doanh.</li></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="be" class="band-blue"><div class="wrap">
+  <div class="title"><span class="emo">🧸</span><h2>Đi cùng con nhỏ</h2></div>
+  <p class="lead">Ngày nào cũng có ít nhất một điểm dành cho các bé. Vài điều giúp cả nhà đỡ mệt:</p>
+  <div class="grid g3">
+    <div class="card"><h3>🚃 Tàu xe</h3><p>Dưới 6 tuổi miễn phí, 6–11 tuổi nửa giá. Tránh giờ 7:30–9:00 và 17:30–19:00 khi có xe nôi.</p></div>
+    <div class="card"><h3>👶 Xe nôi</h3><p>Mang loại gấp gọn. Ga lớn có thang máy nhưng phải đi vòng, cộng thêm 10 phút mỗi lần đổi tàu.</p></div>
+    <div class="card"><h3>♨️ Onsen</h3><p>Trẻ còn mặc tã không vào bể chung. Đặt bể riêng (kashikiri) cho từng gia đình.</p></div>
+    <div class="card"><h3>🌋 Owakudani</h3><p>Có khí lưu huỳnh. Trẻ sơ sinh, người hen suyễn, tim mạch, mang thai không nên dừng lâu.</p></div>
+    <div class="card"><h3>🏷️ Thẻ tên</h3><p>Mỗi bé đeo thẻ ghi tên, khách sạn và số điện thoại của người ở Nhật.</p></div>
+    <div class="card"><h3>🩹 Y tế</h3><p>Mua bảo hiểm du lịch có chi trả y tế. Mang sẵn thuốc hạ sốt quen dùng của bé.</p></div>
+  </div>
+</div></section>
+
+<section id="tien" class="band-pink"><div class="wrap">
+  <div class="title"><span class="emo">💴</span><h2>Chi phí ước tính</h2></div>
+  <p class="lead">Tính cho một người lớn, chưa gồm vé máy bay và mua sắm. Quy đổi theo tỉ giá <b>1 yên = 165 đồng</b>.</p>
+  <div class="conv">
+    <label for="yen" style="font-weight:800">Đổi nhanh ¥ → VND</label>
+    <input id="yen" type="number" min="0" step="100" value="1000" inputmode="numeric">
+    <span style="font-size:26px;font-weight:900">=</span>
+    <output id="vnd" for="yen"></output>
+    <div class="quick" id="quick"></div>
+  </div>
+  <div class="scroll"><table class="tbl">
+    <thead><tr><th>Khoản</th><th>Yên Nhật</th><th>Tiền Việt (×165)</th></tr></thead>
+    <tbody id="cost"></tbody>
+  </table></div>
+  <div class="grid g3" style="margin-top:28px">
+    <div class="card"><h3>🏨 Ở đâu</h3><p>Ueno hoặc Asakusa: có tàu thẳng từ Narita, giá thấp hơn Ginza và Shinjuku. Khách sạn kiểu căn hộ có phòng 4–6 người, cần khoảng 5–6 phòng.</p></div>
+    <div class="card"><h3>🚄 Đi lại</h3><p>Thẻ Suica hoặc Pasmo trong Tokyo. Hakone Freepass 2 ngày cộng phụ phí ghế Romancecar. Không cần JR Pass.</p></div>
+    <div class="card"><h3>🧳 Hành lý</h3><p>Đêm Hakone chỉ mang túi nhỏ. Hành lý lớn gửi lại khách sạn Tokyo rồi nhận phòng lại vào ngày 6.</p></div>
+  </div>
+  <div class="warn">⚠️ Giá, giờ mở cửa và ngày lễ trong trang này viết theo mặt bằng chung, chưa tra lại nguồn chính thức cho tháng 4/2027. Cần kiểm tra trước khi đặt.</div>
+</div></section>
+
+<section id="dat"><div class="wrap">
+  <div class="title"><span class="emo">✅</span><h2>Việc cần đặt trước</h2></div>
+  <p class="lead">Visa cho 9 người Việt Nam là việc dài nhất, nộp hồ sơ muộn nhất giữa tháng 2/2027. Hộ chiếu Úc được miễn visa ngắn ngày. Tích vào ô để theo dõi (lưu trên máy của bạn).</p>
+  <ul class="check" id="check"></ul>
+</div></section>
+
+<section id="them" class="band-green"><div class="wrap">
+  <div class="title"><span class="emo">✨</span><h2>Đề xuất thêm</h2></div>
+  <div class="grid g3">
+    <div class="card"><h3>💜 Ngắm hoa khác</h3><p>Tử đằng ở đền Kameido Tenjin (từ khoảng 20/4), nemophila ở công viên Hitachi Seaside cách Tokyo 2 giờ.</p></div>
+    <div class="card"><h3>🗻 Phú Sĩ gần hơn</h3><p>Đổi ngày 7 thành chuyến đi hồ Kawaguchiko. Lễ hội hoa chi anh thường mở từ giữa tháng 4.</p></div>
+    <div class="card"><h3>🏷️ Outlet Gotemba</h3><p>Cách Hakone 40 phút xe buýt. Ghép vào sáng ngày 6 nếu nhóm ưu tiên mua sắm hơn bảo tàng.</p></div>
+    <div class="card"><h3>☔ Ngày mưa</h3><p>teamLab, thủy cung Sumida, bảo tàng Miraikan ở Odaiba, hoặc khu ẩm thực ga Tokyo.</p></div>
+    <div class="card"><h3>👘 Trải nghiệm</h3><p>Mặc kimono ở Asakusa, lớp làm sushi hoặc làm mẫu đồ ăn giả ở Kappabashi cho các bé.</p></div>
+    <div class="card"><h3>📸 Ảnh cả nhóm</h3><p>Thuê thợ chụp 1 giờ ở Asakusa hoặc bên hồ Ashi. Lập quỹ chung bằng yên cho các bữa ăn nhóm.</p></div>
+  </div>
+  <div class="card" style="margin-top:28px;background:var(--yellow)"><h3>❓ Cần chốt với cả nhóm</h3><ul>
+    <li>Tuổi các bé: quyết định Disney hay Ueno, có cần xe nôi, có đi Owakudani không.</li>
+    <li>"1 Nhật" là một người hay một gia đình? Tổng đang tính là 13 người.</li>
+    <li>Mỗi nhóm nghỉ được mấy ngày? Nếu chỉ 5–6 ngày thì bỏ ngày 7 và đi Hakone về trong ngày.</li>
+    <li>Sân bay, giờ đến và giờ về của từng nhóm. Ngân sách khách sạn và ryokan.</li>
+    <li>Ai dị ứng, ăn kiêng, không ăn đồ sống? Ai có hình xăm (cần ryokan có bể riêng)?</li>
+  </ul></div>
+</div></section>
+
+<footer><div class="wrap">
+  <h3>Nguồn ảnh</h3>
+  <p>Ảnh lấy từ Wikimedia Commons, tải trực tiếp từ máy chủ Wikimedia nên cần có mạng để hiển thị. Tác giả và giấy phép:</p>
+  <p id="credits"></p>
+</div></footer>
+
+<script>
+const W="https://thumb.wikimedia.org/wikipedia/commons/thumb/";
+const T=(p,f)=>W+p+"/"+f+"/960px-"+f;
+const IMG={
+ tokyo:[T("b/b2","Skyscrapers_of_Shinjuku_2009_January.jpg"),"Tokyo về đêm","Morio","CC BY-SA 3.0"],
+ ramen:[T("c/c3","Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg"),"Ramen shoyu","Quercus acuta","CC BY-SA 4.0"],
+ ryokan:[T("2/27","Tamatsukuri_onsen_yado02s3648.jpg"),"Phòng ryokan","663highland","CC BY 2.5"],
+ sensoji:[T("4/43","Sensoji_2023.jpg"),"Chùa Sensoji","Akonnchiroll","CC0"],
+ skytree:[T("8/84","Tokyo_Skytree_2014_%E2%85%A2.jpg"),"Tokyo Skytree","Kakidai","CC BY-SA 3.0"],
+ ginza:[T("5/5b","Ginza-WAKO_at_night.jpg"),"Ginza","Kakidai","CC BY-SA 4.0"],
+ daibutsu:[T("c/c1","The_Great_Buddha_of_K%C5%8Dtoku-in_%28Kamakura_Daibutsu%29.jpg"),"Đại Phật Kamakura","Dandy1022","CC BY-SA 3.0"],
+ enoden:[T("3/36","Enoden_-_Shichirigahama.jpg"),"Tàu Enoden","Kakidai","CC BY-SA 4.0"],
+ hasedera:["https://upload.wikimedia.org/wikipedia/commons/0/0b/HasederaKannondo20120716.jpg","Chùa Hasedera","三人日","CC BY-SA 3.0"],
+ meiji:[T("1/14","Meiji_Shrine_Minami-sando-torii_2023-01-26.jpg"),"Đền Meiji","Asanagi","CC0"],
+ crepe:[T("0/09","Crepes_dsc07085.jpg"),"Crepe","David Monniaux","CC BY-SA 3.0"],
+ shibuya:[T("8/88","Shibuya_Crossing%2C_Aerial.jpg"),"Ngã tư Shibuya","David Kernan","CC BY 4.0"],
+ fuji:[T("b/b5","View_of_Mount_Fuji_from_Lake_Ashi.jpg"),"Phú Sĩ từ hồ Ashi","Quercus acuta","CC0"],
+ owaku:[T("6/6e","A_view_of_Owakudani_and_ropeway%2C_Hakone%2C_Japan4.jpg"),"Cáp treo Owakudani","Joli Rumi","CC BY-SA 4.0"],
+ hakonejinja:[T("c/c7","Hakonejinja_-01.jpg"),"Đền Hakone","Aimaimyi","CC BY-SA 3.0"],
+ openair:[T("9/91","Hakone5.jpg"),"Bảo tàng ngoài trời Hakone","leon&mae","CC BY 2.0"],
+ tower:[T("5/58","Tokyo_Tower_2023.jpg"),"Tháp Tokyo","Akonnchiroll","CC BY-SA 4.0"],
+ zojoji:[T("6/6d","Z%C5%8Dj%C5%8D-ji_20241021.jpg"),"Chùa Zojoji","Supanut Arunoprayote","CC BY 4.0"],
+ disney:[T("4/4b","Tokyo_Disneyland_Cinderella_Castle_2023-07-02.jpg"),"Tokyo Disneyland","LMP 2001","CC BY-SA 4.0"],
+ zoo:[T("3/3a","Ueno_Zoo_2012.JPG"),"Sở thú Ueno","Kakidai","CC BY-SA 3.0"],
+ ameyoko:[T("5/5e","Ueno_20241210_133139.jpg"),"Ameyoko","Ka23 13","CC BY 4.0"],
+ tsukiji:[T("f/fd","2018_Tsukiji_fish_market.jpg"),"Chợ Tsukiji","Kakidai","CC BY-SA 4.0"],
+ sushi:[T("6/60","Sushi_platter.jpg"),"Sushi","chidorian","CC BY-SA 2.0"],
+ daifuku:[T("a/a5","Daifuku_1.jpg"),"Daifuku","Lyzzy","CC BY 2.5"],
+ monja:[T("9/93","Monjayaki-2006-06-25.jpg"),"Monjayaki","Syohei Arai","CC BY-SA 4.0"],
+ shabu:[T("c/c3","Shabu_shabu_udon_in_Tokyo.jpg"),"Shabu-shabu","Syced","CC0"],
+ sukiyaki:[T("3/32","Sukiyaki_01.jpg"),"Sukiyaki","ajari","CC BY 2.0"]
+};
+const ph=(k,label)=>`<div class="ph"><img loading="lazy" src="${IMG[k][0]}" alt="${IMG[k][1]}" onerror="this.remove()"><span>${label||IMG[k][1]}</span></div>`;
+
+const DAYS=[
+ {c:"#ff5d8f",d:"Thứ Bảy 10/4",t:"Đến Tokyo",b:"Ngủ Tokyo",g:["tokyo","ramen","sensoji"],
+  tl:[["Đến nơi","Các nhóm bay đến Narita hoặc Haneda. Người ở Nhật đón, phát thẻ Suica và SIM."],["15:00","Nhận phòng. Ai đến sớm gửi hành lý rồi dạo quanh khách sạn."],["18:30","Ăn tối nhẹ gần khách sạn, ngủ sớm để quen múi giờ."]],
+  food:"Ramen gần khách sạn. Chia nhóm 4–5 người vì quán nhỏ.",kid:"Không xếp điểm tham quan, để các bé nghỉ sau chuyến bay."},
+ {c:"#e63946",d:"Chủ nhật 11/4",t:"Asakusa · Skytree · Ginza",b:"Ngủ Tokyo",g:["sensoji","skytree","ginza"],
+  tl:[["9:00","Chùa Sensoji và phố Nakamise. Đi sớm vì sau 10:30 rất đông."],["11:00","Tokyo Skytree, đi bộ 20 phút hoặc 1 ga tàu."],["12:30","Ăn trưa sushi băng chuyền tại Solamachi."],["14:30","Ginza: phố Chuo-dori cấm xe chiều cuối tuần. Uniqlo, Matsumoto Kiyoshi, Itoya, Ginza Six."],["18:00","Sang Tsukishima (10 phút) ăn monjayaki."]],
+  food:"Trưa sushi băng chuyền · tối monjayaki ở phố Monja · kem matcha Asakusa.",kid:"Thủy cung Sumida dưới chân Skytree. Nakamise đông, nên địu thay vì xe nôi."},
+ {c:"#2ec4b6",d:"Thứ Hai 12/4",t:"Kamakura · Enoshima",b:"Ngủ Tokyo",g:["daibutsu","enoden","hasedera"],
+  tl:[["8:30","Tàu JR Yokosuka từ ga Tokyo đến Kamakura, khoảng 1 giờ."],["10:00","Tàu Enoden đến ga Hase: Đại Phật Kotoku-in, rồi chùa Hasedera nhìn ra biển."],["12:30","Ăn trưa cơm cá shirasu."],["14:00","Đi Enoden tiếp đến Enoshima ngắm biển, hoặc quay về thăm đền Tsurugaoka Hachimangu."],["15:30","Phố Komachi: đồ ngọt, quà lưu niệm."],["17:00","Về Tokyo. Tối tự do."]],
+  food:"Cơm cá shirasu · đồ ngọt phố Komachi.",kid:"Tàu Enoden chạy sát biển, các bé rất thích. Hasedera nhiều bậc thang."},
+ {c:"#9b5de5",d:"Thứ Ba 13/4",t:"Harajuku · Shibuya",b:"Ngủ Tokyo",g:["shibuya","meiji","crepe"],
+  tl:[["9:30","Đền Meiji, đi bộ trong rừng khoảng 1 giờ."],["11:00","Phố Takeshita: crepe, kẹo bông. Mỹ phẩm tại @cosme Tokyo ngay ga Harajuku."],["12:30","Ăn trưa ramen quanh Harajuku hoặc Omotesando."],["14:00","Omotesando, Kiddy Land."],["16:00","Shibuya: ngã tư Scramble, tượng Hachiko. Lên Shibuya Sky đón hoàng hôn (khoảng 18:10)."],["19:00","Ăn tối lẩu shabu-shabu."]],
+  food:"Crepe Takeshita · ramen · lẩu shabu-shabu ăn thỏa thích.",kid:"Kiddy Land. Shibuya Sky không cho mang xe nôi và túi lên sân thượng, có tủ gửi."},
+ {c:"#3a86ff",d:"Thứ Tư 14/4",t:"Hakone",b:"Ngủ ryokan Hakone",g:["fuji","owaku","hakonejinja"],
+  tl:[["8:30","Tàu Romancecar từ Shinjuku đến Hakone-Yumoto, khoảng 85 phút."],["10:30","Tàu leo núi Hakone Tozan lên Gora, cáp kéo lên Sounzan."],["12:00","Cáp treo qua Owakudani: thung lũng núi lửa, trứng đen. Trời quang thì thấy Phú Sĩ."],["14:00","Tàu trên hồ Ashi sang Moto-Hakone, cổng torii đền Hakone bên hồ."],["16:30","Về ryokan. Tắm onsen, ăn tối kaiseki."]],
+  food:"Trứng đen Owakudani · bữa tối kaiseki tại ryokan.",kid:"Tàu leo núi, cáp treo, tàu trên hồ: ba loại phương tiện trong một ngày. Không dừng lâu ở Owakudani."},
+ {c:"#ff9f1c",d:"Thứ Năm 15/4",t:"Hakone → Tháp Tokyo",b:"Ngủ Tokyo",g:["tower","openair","zojoji"],
+  tl:[["9:30","Bảo tàng ngoài trời Hakone: khu trẻ leo trèo, chỗ ngâm chân nước nóng."],["12:00","Ăn trưa ở Gora hoặc Hakone-Yumoto, mua bánh manju làm quà."],["14:00","Romancecar về Shinjuku, về khách sạn nghỉ."],["17:30","Chùa Zojoji và tháp Tokyo lúc lên đèn."],["19:30","Ăn tối sushi."]],
+  food:"Sushi buổi tối.",kid:"Khu leo trèo ở bảo tàng. Mang thêm tất và quần áo thay."},
+ {c:"#7cb518",d:"Thứ Sáu 16/4",t:"Ngày tự chọn",b:"Ngủ Tokyo",g:["disney","ameyoko","zoo"],
+  tl:[["Cả ngày","Gia đình có trẻ: Tokyo Disneyland hoặc DisneySea. Nhẹ hơn: sở thú Ueno buổi sáng, teamLab Planets buổi chiều."],["Sáng","Nhóm mua sắm: Ameyoko ở Ueno mua thuốc và mỹ phẩm giá tốt."],["Chiều","Shinjuku hoặc Ikebukuro: điện máy, Don Quijote, đồ ngọt tầng hầm bách hóa."],["19:00","Cả nhóm ăn tối chia tay, đặt phòng riêng."]],
+  food:"Sukiyaki hoặc yakiniku chia tay.",kid:"Disney nên có mặt trước giờ mở cửa 30–45 phút."},
+ {c:"#3d348b",d:"Thứ Bảy 17/4",t:"Tsukiji · Ra sân bay",b:"Về nhà",g:["tsukiji","sushi","daifuku"],
+  tl:[["8:00","Chợ ngoài Tsukiji: sushi, trứng cuộn tamagoyaki, dâu, hải sản nướng. Đến trước 9:00."],["10:30","Về khách sạn trả phòng. Ai bay tối gửi hành lý và mua nốt quà."],["Ra sân bay","Có mặt trước giờ bay 3 giờ để kịp làm thủ tục hoàn thuế."]],
+  food:"Sushi sáng · tamagoyaki · daifuku dâu.",kid:"Chợ hẹp và đông, nên địu bé."}
+];
+document.getElementById("days").innerHTML=DAYS.map((x,i)=>`
+ <article class="day" style="--c:${x.c}">
+  <div class="day-head"><div class="day-num">${i+1}</div><div><div class="date">${x.d}</div><h3>${x.t}</h3></div><span class="badge">🛏️ ${x.b}</span></div>
+  <div class="gallery">${x.g.map(k=>ph(k)).join("")}</div>
+  <div class="day-body">
+   <ul class="tl">${x.tl.map(r=>`<li><time>${r[0]}</time>${r[1]}</li>`).join("")}</ul>
+   <div class="side"><div class="chip food"><b>🍜 Ăn gì</b>${x.food}</div><div class="chip kid"><b>🧸 Cho các bé</b>${x.kid}</div></div>
+  </div>
+ </article>`).join("");
+
+const FOODS=[
+ ["sushi","Sushi","Solamachi · Ginza · Tsukiji","Băng chuyền hợp trẻ nhỏ: Nemuro Hanamaru, Sushiro, Kura Sushi. Ở chợ Tsukiji có Sushizanmai.",["Ngày 2","Ngày 6","Ngày 8"]],
+ ["monja","Monjayaki","Phố Monja, Tsukishima","Bánh xèo bột loãng kiểu Tokyo, tự nướng trên bàn nóng. Gợi ý: Monja Kondo, Moheji. Để trẻ ngồi phía ngoài.",["Ngày 2"]],
+ ["ramen","Ramen","Ga Tokyo · Harajuku","Tokyo Ramen Street, Afuri, Ippudo, Ichiran. Quán nhỏ nên chia nhóm 4–5 người.",["Ngày 1","Ngày 4"]],
+ ["shabu","Lẩu shabu-shabu","Shibuya","Ăn thỏa thích ở Nabezo hoặc Shabu-yo, nhận đặt bàn nhóm đông.",["Ngày 4"]],
+ ["sukiyaki","Sukiyaki","Asakusa","Asakusa Imahan: giá cao, hợp bữa chia tay cả nhóm.",["Ngày 7"]],
+ ["crepe","Crepe và parfait","Harajuku · Ginza","Crepe phố Takeshita, parfait Shiseido Parlour, kem matcha Suzukien ở Asakusa.",["Ngày 2","Ngày 4"]],
+ ["daifuku","Đồ ngọt mùa dâu","Tsukiji · tầng hầm bách hóa","Tháng 4 còn mùa dâu: daifuku dâu, dâu xiên. Bánh làm quà mua ngày cuối.",["Ngày 3","Ngày 8"]]
+];
+document.getElementById("foods").innerHTML=FOODS.map(f=>`<div class="food">${ph(f[0])}<div class="t"><h3>${f[1]}</h3><div class="where">📍 ${f[2]}</div><p>${f[3]}</p>${f[4].map(t=>`<span class="tag">${t}</span>`).join("")}</div></div>`).join("");
+
+const RATE=165, nf=new Intl.NumberFormat("vi-VN");
+const tr=y=>(y*RATE/1e6).toLocaleString("vi-VN",{maximumFractionDigits:1});
+const COST=[["🏨 Khách sạn Tokyo 6 đêm, chia phòng",60000,90000],["♨️ Ryokan Hakone 1 đêm, 2 bữa",25000,40000],["🍣 Ăn uống 8 ngày",40000,60000],["🚄 Đi lại, gồm Hakone Freepass và Romancecar",20000,25000],["🎟️ Vé tham quan (Skytree, Shibuya Sky, bảo tàng, Disney nếu đi)",10000,20000]];
+const sum=[COST.reduce((a,c)=>a+c[1],0),COST.reduce((a,c)=>a+c[2],0)];
+document.getElementById("cost").innerHTML=[...COST,["Tổng mỗi người lớn",...sum]].map(c=>`<tr><td>${c[0]}</td><td class="yen">¥${nf.format(c[1])} – ¥${nf.format(c[2])}</td><td class="vnd">${tr(c[1])} – ${tr(c[2])} triệu đ</td></tr>`).join("");
+
+const yen=document.getElementById("yen"),vnd=document.getElementById("vnd");
+const upd=()=>{vnd.textContent=nf.format(Math.round((+yen.value||0)*RATE))+" đ"};
+yen.addEventListener("input",upd);upd();
+document.getElementById("quick").innerHTML=[500,1000,3000,5000,10000,30000].map(v=>`<button type="button" data-v="${v}">¥${nf.format(v)}</button>`).join("");
+document.getElementById("quick").addEventListener("click",e=>{if(e.target.dataset.v){yen.value=e.target.dataset.v;upd()}});
+
+const TODO=[["Tháng 1/2027","Chốt ngày đi, danh sách người, tuổi các bé"],["Tháng 1/2027","Đặt vé máy bay"],["Tháng 1/2027","Đặt khách sạn Tokyo và ryokan Hakone, chọn loại hủy miễn phí"],["Giữa tháng 2/2027","Nhóm Việt Nam nộp hồ sơ visa; người ở Nhật chuẩn bị giấy mời, giấy bảo lãnh nếu cần"],["Giữa tháng 3/2027","Đặt vé Romancecar và Hakone Freepass"],["Giữa tháng 3/2027","Đặt Shibuya Sky khung hoàng hôn, vé Disney, teamLab"],["Cuối tháng 3/2027","Đặt bàn: monja Tsukishima, shabu-shabu, bữa chia tay"],["Đầu tháng 4/2027","Bảo hiểm du lịch, eSIM, đổi yên, lập nhóm chat chung"]];
+let saved={};try{saved=JSON.parse(localStorage.getItem("tokyo2027-todo")||"{}")}catch(e){}
+const ul=document.getElementById("check");
+ul.innerHTML=TODO.map((t,i)=>`<li><label><input type="checkbox" data-i="${i}" ${saved[i]?"checked":""}><span><small>${t[0]}</small>${t[1]}</span></label></li>`).join("");
+ul.addEventListener("change",e=>{saved[e.target.dataset.i]=e.target.checked;try{localStorage.setItem("tokyo2027-todo",JSON.stringify(saved))}catch(err){}});
+
+document.getElementById("credits").textContent=Object.values(IMG).map(v=>`${v[1]}: ${v[2]} (${v[3]})`).join(" · ");
+
+const hero=document.querySelector(".hero");
+for(let i=0;i<14;i++){const p=document.createElement("span");p.className="petal";p.textContent="🌸";p.setAttribute("aria-hidden","true");
+ p.style.left=(Math.random()*100)+"%";p.style.animationDuration=(8+Math.random()*9)+"s";p.style.animationDelay=(-Math.random()*12)+"s";p.style.fontSize=(14+Math.random()*16)+"px";hero.appendChild(p)}
+</script>
+</body>
+</html>
